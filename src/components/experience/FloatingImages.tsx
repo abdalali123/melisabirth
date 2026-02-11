@@ -36,7 +36,8 @@ export const FloatingImages = ({ images, isVisible, enableGyro }: FloatingImages
       src,
       x: 10 + Math.random() * 80,
       y: 10 + Math.random() * 70,
-      size: 150 + Math.random() * 50, // ⚡ fixed size to fully show
+      // Slightly smaller default size + responsive max width
+      size: 120 + Math.random() * 40,
       rotation: -15 + Math.random() * 30,
       delay: i * 0.5,
       depth: 0.3 + Math.random() * 0.7,
@@ -90,6 +91,7 @@ export const FloatingImages = ({ images, isVisible, enableGyro }: FloatingImages
               left: `${img.x}%`,
               top: `${img.y}%`,
               width: `${img.size}px`,
+              maxWidth: '42vw',
               transform: `translate(-50%, -50%) translate(${parallaxX}px, ${parallaxY}px) rotate(${img.rotation}deg)`,
               opacity: 1,
               animation: `floating-drift ${img.floatDuration}s ease-in-out ${img.delay}s infinite alternate`,
