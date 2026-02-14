@@ -19,18 +19,13 @@ export interface ExperienceConfig {
 }
 
 export const defaultConfig: ExperienceConfig = {
-  name: "Riham", // <-- change the name here
+  name: "Melisa", // <-- change the name here
   language: "en",
   birthdayDate: new Date().toISOString(),
   // Image paths are served from the Vite `public` folder.
   // Use the actual filenames (e.g. .jpg) so Phase 9 can render them.
   images: [
-    "/images/1.jpg",
-    "/images/2.jpg",
-    "/images/3.jpg",
-    "/images/4.jpg",
-    "/images/5.jpg",
-    "/images/6.jpg",
+
   ],
   timings: {
     phase0: 6000,
